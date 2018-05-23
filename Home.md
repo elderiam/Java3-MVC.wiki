@@ -1,6 +1,7 @@
 # Configuarcion de mongodb
 
 spring.data.mongodb.host=ds45454.mlab.com
+
 *Puerto
 spring.data.mongodb.port=66767
 
