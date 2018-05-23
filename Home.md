@@ -12,6 +12,7 @@ spring.data.mongodb.username=tusuario
 spring.data.mongodb.password=tupassword
 
 *Base de datos
+
 spring.data.mongodb.database=tu_base
 Activar repositorios
 spring.data.mongodb.repositories.enabled=true
